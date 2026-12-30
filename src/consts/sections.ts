@@ -101,7 +101,7 @@ const sections = [
           "Software Updates",
           "Client Updates",
           "Problem Scanning",
-          "Revert Client Versions",
+          "Custom Client Versions",
           "Switch Clients",
           "Gas Price Configuration",
           "Reset Blockchain State",

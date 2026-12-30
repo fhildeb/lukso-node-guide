@@ -188,6 +188,6 @@ sudo lukso status
 
 :::warning
 
-If you are still running into issues, [scan for problems](/docs/guides/maintenance/problem-scanning.md), [update your clients and configuration](/docs/guides/maintenance/client-updates.md), or [revert the client version](/docs/guides/maintenance/revert-client-versions.md).
+If you are still running into issues, [scan for problems](/docs/guides/maintenance/problem-scanning.md), [update your clients and configuration](/docs/guides/maintenance/client-updates.md), or [revert the client version](/docs/guides/maintenance/custom-client-versions.md).
 
 :::
