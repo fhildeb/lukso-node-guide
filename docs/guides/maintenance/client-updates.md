@@ -109,7 +109,7 @@ sudo pkill validator
 
 </details>
 
-## 2. Update CLI and CLients
+## 2. Update CLI and Clients
 
 Install the latest CLI version and update the client software.
 
@@ -190,6 +190,12 @@ sudo lukso update
 :::tip
 
 Check your updated client versions again using the commands above to verify they were installed correctly.
+
+:::
+
+:::info Custom Client Versions
+
+To install a custom version of a blockchain client that is either older or newer than the default version from the LUKSO CLI, refer to the [Custom Client Versions](/docs/guides/maintenance/custom-client-versions.md) guide.
 
 :::
 
