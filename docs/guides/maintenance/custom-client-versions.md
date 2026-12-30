@@ -1,15 +1,21 @@
 ---
-sidebar_label: "11.4 Revert Client Versions"
+sidebar_label: "11.4 Custom Client Versions"
 sidebar_position: 4
-description: "Learn how to safely downgrade LUKSO execution and consensus clients to previous versions for improved node stability and compatibility."
+description: "Learn how to safely downgrade or update LUKSO execution and consensus clients for improved node stability and compatibility."
 ---
 
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
-# 11.4 Revert Client Versions
+# 11.4 Custom Client Versions
 
-The [LUKSO CLI](https://github.com/lukso-network/tools-lukso-cli) allows to downgrade clients to an earlier version below the latest supported one. This might solve potential stability, database, or configuration issues that happen after an upgrade or maintenance. However, keep in mind that older versions must feature support for the latest [network fork](/docs/archive/network/network-forks.md) to keep up with the current chain head and stake funds.
+The [LUKSO CLI](https://github.com/lukso-network/tools-lukso-cli) allows to downgrade or upgrade clients to specific versions that are different to the latest supported ones that come with the [LUKSO Network Configuration](https://github.com/lukso-network/network-configs). Doing so might solve software bugs or potential stability, database, and configuration issues introduced after maintenance on your machine.
+
+:::warning Fork Rule Mismatch
+
+If you consider to downgrade, ensure that the **older version supports** the latest [network fork](/docs/archive/network/network-forks.md). Otherwise, your client can not keep up with the chain head to stake funds.
+
+:::
 
 :::info
 
@@ -127,6 +133,10 @@ Exchange `<lukso-working-directory>` with the actual folder name of your node se
 Custom client versions can be installed using the regular installation command with additional flags. The terminal interface will give you the option to choose your execution and consensus client and will download the specified version from the flags. Multiple flags can be attached to install a custom consensus and execution client version simultaneously.
 
 ```sh
+
+# Overwrite default Geth Version after Dec 2026 Fork Issue
+sudo lukso install --geth-tag 1.17.10 --geth-commit-hash 1df30b18
+
 # Overwrite default Geth Version after Pectra
 sudo lukso install --geth-tag 1.15.11 --geth-commit-hash 36b2371c
 
@@ -157,7 +167,7 @@ sudo lukso install --nimbus2-tag v24.2.1 --nimbus2-commit-hash 7fe43fc
 
 :::tip
 
-The **Geth**, **Nethermind**, and **Nimbus-Eth2** clients require an additional commit hash to the release tag, both attached as flags.
+The **Geth**, **Nethermind**, and **Nimbus-Eth2** clients require an additional commit hash to the release tag, both attached as flags. All parameters can be combined to change the version of the execution and an consensus client in one command.
 
 :::
 
