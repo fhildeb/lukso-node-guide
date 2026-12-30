@@ -77,7 +77,7 @@ const software = {
     {
       name: "Geth",
       link: "https://github.com/ethereum/go-ethereum/releases",
-      version: "1.17.2",
+      version: "1.17.10",
     },
     {
       name: "Teku",
